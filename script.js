@@ -31,6 +31,9 @@ const scoreText = document.getElementById('score-text');
 const reviewBtn = document.getElementById('review-btn');
 const restartBtn = document.getElementById('restart-btn');
 const newQuizBtn = document.getElementById('new-quiz-btn');
+const retryWrongBtn = document.getElementById('retry-wrong-btn');
+
+let wrongQuestionsData = [];
 
 const templateData = `# Chương 1
 Ai chủ trì hội nghị hợp nhất 3 tổ chức cộng sản của nước ta?
@@ -440,15 +443,24 @@ function submitQuiz() {
 
 function calculateScore() {
     let score = 0;
+    wrongQuestionsData = [];
     questionsData.forEach((q, idx) => {
         if (checkAnswerCorrect(idx)) {
             score++;
+        } else {
+            wrongQuestionsData.push(JSON.parse(JSON.stringify(q)));
         }
     });
 
     quizScreen.classList.remove('active');
     resultScreen.classList.add('active');
     scoreText.innerText = `${score}/${questionsData.length}`;
+    
+    if (wrongQuestionsData.length > 0) {
+        retryWrongBtn.style.display = 'inline-flex';
+    } else {
+        retryWrongBtn.style.display = 'none';
+    }
     
     const percentage = score / questionsData.length;
     if (percentage === 1) {
@@ -473,6 +485,32 @@ reviewBtn.onclick = () => {
 restartBtn.onclick = () => {
     userAnswers = {};
     isReviewMode = false;
+    submitQuizBtn.style.display = 'block';
+    startQuiz();
+};
+
+retryWrongBtn.onclick = () => {
+    questionsData = wrongQuestionsData;
+    
+    if (shuffleToggle && shuffleToggle.classList.contains('selected')) {
+        shuffleArray(questionsData);
+        questionsData.forEach(q => {
+            const originalCorrectIndices = q.correctLetters.map(letter => letter.charCodeAt(0) - 65);
+            let mappedOptions = q.options.map((optText, i) => {
+                return { text: optText, isCorrect: originalCorrectIndices.includes(i) };
+            });
+            shuffleArray(mappedOptions);
+            q.options = mappedOptions.map(o => o.text);
+            q.correctLetters = [];
+            mappedOptions.forEach((o, i) => {
+                if (o.isCorrect) q.correctLetters.push(String.fromCharCode(65 + i));
+            });
+        });
+    }
+    
+    userAnswers = {};
+    isReviewMode = false;
+    resultScreen.classList.remove('active');
     submitQuizBtn.style.display = 'block';
     startQuiz();
 };

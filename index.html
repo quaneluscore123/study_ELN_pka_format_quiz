@@ -95,9 +95,13 @@ C."></textarea>
                     <span id="score-text">0/10</span>
                 </div>
                 <p id="feedback-text">Bạn đã hoàn thành bài thi!</p>
-                <div class="result-actions">
-                    <button id="review-btn" class="primary-btn">Xem Lại Đáp Án</button>
-                    <button id="restart-btn" class="secondary-btn">Làm Lại Bài Này</button>
+                <div class="result-actions"
+                    style="display: flex; gap: 1rem; justify-content: center; margin-top: 2rem; flex-wrap: wrap;">
+                    <button id="review-btn" class="secondary-btn">Xem Lại Bài Làm</button>
+                    <button id="retry-wrong-btn" class="primary-btn"
+                        style="display: none; background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);">Làm Lại
+                        Các Câu Sai</button>
+                    <button id="restart-btn" class="primary-btn">Làm Lại Bài Này</button>
                     <button id="new-quiz-btn" class="secondary-btn">Tạo Bài Mới</button>
                 </div>
             </div>
