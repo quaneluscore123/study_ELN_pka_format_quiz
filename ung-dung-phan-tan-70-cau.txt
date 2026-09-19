@@ -1,0 +1,488 @@
+# Bộ Đề Trắc Nghiệm Ứng Dụng Phân Tán
+Trong hệ điều hành, thuật ngữ "bế tắc" (deadlock) có nghĩa là gì?
+A. Một lỗi khi bộ nhớ bị tràn
+B. Sự cố trong quản lý tệp tin
+C. Một cách tổ chức ưu tiên giữa các tiến trình
+D. Một tình huống mà không có tiến trình nào có thể tiến hành
+D.
+
+Hệ phân tán là gì?
+A. Một tập hợp các máy tính độc lập mà đối với người dùng, nó như một hệ thống đơn giản
+B. Một hệ thống kết nối qua mạng, nhưng các phần mềm trên các máy tính hoạt động độc lập
+C. Một hệ thống cung cấp dịch vụ mà không cần thống nhất về giao diện
+D. Một tập hợp các máy tính thực hiện các tác vụ riêng rẽ không cần mạng
+A.
+
+Kỹ thuật xác thực nào dưới đây dựa trên sinh trắc học?
+A. Sử dụng mật khẩu
+B. Xác thực qua mã OTP
+C. Xác thực bằng dấu vân tay
+D. Câu hỏi bảo mật
+C.
+
+Kỹ thuật phân tán nào hỗ trợ lập trình hướng đối tượng?
+A. RPC
+B. SOAP
+C. REST
+D. RMI
+D.
+
+Kỹ thuật phân tán nào hỗ trợ ứng dụng Web?
+A. SOAP
+B. RMI
+C. RPC
+D. REST
+D.
+
+Vai trò của bộ lập lịch trong hệ điều hành là gì?
+A. Quản lý và phân bổ tài nguyên giữa các tiến trình
+B. Thực hiện giám sát toàn bộ phần mềm hệ thống
+C. Bảo vệ tiến trình khỏi lỗi phần cứng
+D. Xác định lỗi phần mềm
+A.
+
+Ưu điểm của tiến trình nhẹ (thread) là gì?
+A. Các thao tác với luồng có chi phí thấp và không cần sự can thiệp của tầng nhân
+B. Các thao tác với luồng có chi phí thấp và có sự hỗ trợ tương tác của tầng nhân
+C. Tiến trình nhẹ không gây lỗi hệ thống
+D. Tiến trình nhẹ hoạt động độc lập hoàn toàn
+B.
+
+Đặc điểm nào sau đây là đặc trưng của hệ phân tán?
+A. Tính tập trung
+B. Tính trong suốt
+C. Tính độc lập hoàn toàn
+D. Tính cố định
+B.
+
+Mục tiêu chính của mã hóa dữ liệu là gì?
+A. Tăng tốc độ truyền dữ liệu
+B. Phân tích dữ liệu nhanh chóng
+C. Đảm bảo tính bảo mật của dữ liệu
+D. Giảm kích thước tệp
+C.
+
+Mô hình dữ liệu quan hệ (Relational Data Model) sử dụng cấu trúc nào để tổ chức dữ liệu?
+A. Tập tin văn bản
+B. Bảng
+C. Cây
+D. Đồ thị
+B.
+
+Trong RPC (Remote Procedure Call), quy trình nào bị tạm ngưng khi thực hiện cuộc gọi thủ tục từ xa?
+A. Quy trình gọi trên máy tính A
+B. 
+C. Không có quy trình nào bị tạm ngưng
+D. Cả hai quy trình trên máy tính A và B
+A.
+
+Kỹ thuật phân tán nào hỗ trợ lập trình thủ tục?
+A. REST
+B. SOAP
+C. RPC
+D. RMI
+C.
+
+Hệ phân tán thường không có đặc điểm nào sau đây?
+A. Tập trung vào phân bố trên một nút trung tâm
+B. Tính trong suốt
+C. Chia sẻ tài nguyên
+D. Tính co giãn
+A.
+
+Thuật toán Cristian được sử dụng để làm gì trong hệ phân tán?
+A. Đồng bộ hóa thời gian
+B. Quản lý tài nguyên
+C. Phát hiện bế tắc
+D. Phân phối dữ liệu
+A.
+
+Thuật toán Lamport được sử dụng để làm gì?
+A. Đồng bộ hóa thời gian logic
+B. Quản lý tiến trình
+C. Phân phối tài nguyên
+D. Phát hiện lỗi phần cứng
+A.
+
+Thuật toán Berkeley được sử dụng để làm gì trong hệ phân tán?
+A. Đồng bộ hóa thời gian
+B. Quản lý bộ nhớ
+C. Phát hiện bế tắc
+D. Phân phối dữ liệu
+A.
+
+Thuật toán Bully được sử dụng để làm gì trong hệ phân tán?
+A. Đồng bộ hóa thời gian
+B. Bầu chọn điều phối viên (coordinator)
+C. Quản lý tài nguyên
+D. Phát hiện lỗi phần mềm
+B.
+
+Thuật toán Ring được sử dụng để làm gì trong hệ phân tán?
+A. Đồng bộ hóa thời gian
+B. Bầu chọn điều phối viên
+C. Quản lý tiến trình
+D. Phát hiện bế tắc
+B.
+
+24 giờ sau khi được đồng bộ, chênh lệch tối đa của đồng hồ là 1 trong $10^{\wedge}6$ Chênh lệch này tương ứng với bao nhiêu?
+A. 86.4 [s]
+B. 864 [ms]
+C. 864 [s]
+D. 86.4 [ms]
+D.
+
+Nếu một hệ thống có 3 máy chủ, mỗi máy chủ có xác suất gặp sự cố là 0.1 trong một ngày, xác suất để hệ thống vẫn hoạt động đúng sau một ngày là bao nhiêu?
+A. 0.999
+B. 0.9
+C. 0.97
+D. 0.9999
+C.
+
+Trong hệ phân tán, thời gian truyền tin từ máy khách C đến máy chủ S là 5 [ms], thời gian xử lý tại máy chủ là 5 [ms], và thời gian tổng từ yêu cầu đến phản hồi là 20 [ms]. Thời gian truyền tin từ S về C (ŌTreq) là bao nhiêu?
+A. 5 [ms]
+B. 10 [ms]
+C. 15 [ms]
+D. 20 [ms]
+A.
+
+Thuật toán nào sử dụng vector để đồng bộ hóa thời gian trong hệ phân tán?
+A. Cristian
+B. Lamport
+C. Berkeley
+D. Vector Clock
+D.
+
+Lúc 10:27:540, máy chủ B yêu cầu thời gian từ máy chủ A. Lúc 10:27:610, B nhận được phản hồi với thời gian 10:27:375. Độ lệch đồng hồ của B so với A là bao nhiêu (giả sử không có thời gian xử lý tại A)?
+A. 235 [1/100 giây]
+B. -235 [1/100 giây]
+C. 165 [1/100 giây]
+D. -165 [1/100 giây]
+D.
+
+Mô hình đồng hồ trong biểu đồ tiến trình có thể minh họa vector Lamport không?
+A. Đúng
+B. Sai
+B.
+
+Thuật toán nào sử dụng Time Server để đồng bộ hóa thời gian?
+A. Cristian
+B. Lamport
+C. Berkeley
+D. Bully
+A.
+
+Kỹ thuật nào sau đây không phải là kỹ thuật phân tán?
+A. RPC
+B. RMI
+C. SOAP
+D. FTP
+D.
+
+Mục đích của xác thực trong hệ phân tán là gì?
+A. Tăng tốc độ truyền dữ liệu
+B. Xác minh danh tính người dùng hoặc hệ thống
+C. Giảm độ trễ
+D. Tăng dung lượng lưu trữ
+B.
+
+Hệ phân tán có thể hỗ trợ chia sẻ tài nguyên bằng cách nào?
+A. Sử dụng một máy chủ duy nhất
+B. Phân bố tài nguyên trên nhiều nút
+C. Ngắt kết nối mạng
+D. Tập trung tài nguyên
+B.
+
+Hệ phân tán có tính co giãn nghĩa là gì?
+A. Hệ thống không thể mở rộng
+B. Hệ thống có thể mở rộng hoặc thu hẹp tài nguyên dễ dàng
+C. Hệ thống cố định tài nguyên
+D. Hệ thống không cần mạng
+B.
+
+Trong hệ phân tán, độ trễ (latency) thường được đo bằng gì?
+A. Dung lượng lưu trữ
+B. Thời gian truyền dữ liệu qua mạng
+C. Số lượng máy tính
+D. Tốc độ xử lý CPU
+B.
+
+Kỹ thuật nào sau đây sử dụng XML để giao tiếp trong hệ phân tán?
+A. RPC
+B. RMI
+C. SOAP
+D. REST
+C.
+
+Trong hệ phân tán, tính chịu lỗi được đo bằng cách nào?
+A. Số lượng máy tính trong hệ thống
+B. Khả năng tiếp tục hoạt động khi có lỗi
+C. Tốc độ xử lý của hệ thống
+D. Dung lượng lưu trữ
+B.
+
+Hệ phân tán có thể sử dụng mô hình nào để tổ chức dữ liệu?
+A. Mô hình quan hệ
+B. Mô hình tập tin văn bản
+C. Mô hình đồ thị
+D. Cả A và C
+D.
+
+Thuật toán nào không được sử dụng để đồng bộ hóa thời gian trong hệ phân tán?
+A. Cristian
+B. Berkeley
+C. Lamport
+D. Bully
+D.
+
+Trong hệ phân tán, tính trong suốt có nghĩa là gì?
+A. Người dùng phải biết vị trí của mọi tài nguyên
+B. Người dùng không cần biết tài nguyên được phân bố như thế nào
+C. Hệ thống không cần bảo mật
+D. Hệ thống không chia sẻ tài nguyên
+B.
+
+Thuật toán nào sau đây sử dụng trung bình thời gian từ các máy để đồng bộ hóa đồng hồ?
+A. Cristian
+B. Berkeley
+C. Lamport
+D. Vector Clock
+B.
+
+Trong thuật toán Lamport, thời gian logic được sử dụng để làm gì?
+A. Đồng bộ hóa thời gian thực
+B. Xác định thứ tự xảy ra của các sự kiện
+C. Quản lý tài nguyên
+D. Phát hiện lỗi phần cứng
+B.
+
+Trong hệ phân tán, Vector Clock khác với Lamport Clock ở điểm nào?
+A. Vector Clock không đồng bộ hóa thời gian
+B. Vector Clock sử dụng vector để theo dõi nhiều máy
+C. Lamport Clock phức tạp hơn Vector Clock
+D. Vector Clock không cần mạng
+B.
+
+Nếu thời gian truyền tin từ máy A đến máy B là 10 [ms] và thời gian xử lý tại B là 5 [ms], tổng thời gian từ yêu cầu đến phản hồi là bao nhiêu nếu thời gian truyền ngược lại bằng nhau?
+A. 15 [ms]
+B. 20 [ms]
+C. 25 [ms]
+D. 30 [ms]
+C.
+
+Thuật toán Cristian yêu cầu điều kiện nào để hoạt động hiệu quả?
+A. Không cần máy chủ thời gian
+B. Máy chủ thời gian phải có đồng hồ chính xác
+C. Tất cả máy đều độc lập
+D. Không cần mạng
+B.
+
+Trong hệ phân tán, nếu chênh lệch đồng hồ tối đa là $1/10^{\wedge}6$ sau 12 giờ, giá trị này tương ứng với bao nhiêu [ms]?
+A. 43.2 [ms]
+B. 4.32 [ms]
+C. 432 [ms]
+D. 0.432 [ms]
+A.
+
+Thuật toán nào sau đây không sử dụng máy chủ thời gian trung tâm?
+A. Cristian
+B. Berkeley
+C. Lamport
+D. Bully
+C.
+
+Trong hệ phân tán, nếu một máy có độ lệch đồng hồ +50 [ms] so với máy chuẩn, sau khi đồng bộ bằng Cristian, độ lệch sẽ là bao nhiêu (giả sử không có độ trễ truyền)?
+A. 0 [ms]
+B. 50 [ms]
+C. -50 [ms]
+D. 100 [ms]
+A.
+
+Thuật toán nào sử dụng cấu trúc vòng (ring) để bầu chọn điều phối viên?
+A. Bully
+B. Ring
+C. Berkeley
+D. Cristian
+B.
+
+Nếu một hệ thống có 5 máy chủ với xác suất gặp sự cố là 0.2 mỗi ngày, xác suất hệ thống vẫn hoạt động với ít nhất 3 máy là bao nhiêu?
+A. 0.737
+B. 0.8
+C. 0.9
+D. 0.5
+A.
+
+Trong Vector Clock, nếu vector của máy A là [2, 1, 0] và máy B là [1, 2, 0], mối quan hệ giữa hai sự kiện là gì?
+A. Đồng thời
+B. A xảy ra trước B
+C. B xảy ra trước A
+D. Không xác định
+D.
+
+Thuật toán nào sử dụng thời gian trung bình để điều chỉnh đồng hồ của tất cả máy?
+A. Cristian
+B. Lamport
+C. Berkeley
+D. Ring
+C.
+
+Trong hệ phân tán, độ trễ (latency) lớn nhất có thể ảnh hưởng đến gì?
+A. Dung lượng lưu trữ
+B. Hiệu suất hệ thống
+C. Số lượng máy
+D. Bảo mật dữ liệu
+B.
+
+Thuật toán nào không yêu cầu máy chủ trung tâm để đồng bộ hóa?
+A. Cristian
+B. Berkeley
+C. Lamport
+D. Vector Clock
+C.
+
+Nếu thời gian yêu cầu từ máy C đến máy S là 8 [ms] và thời gian xử lý là 6 [ms], tổng thời gian phản hồi là 22 [ms], thời gian truyền ngược lại là bao nhiêu?
+A. 4 [ms]
+B. 6 [ms]
+C. 8 [ms]
+D. 10 [ms]
+C.
+
+Kỹ thuật nào sau đây sử dụng JSON để giao tiếp trong hệ phân tán?
+A. SOAP
+B. REST
+C. RPC
+D. RMI
+B.
+
+Trong RPC, thông tin nào được truyền từ người gọi đến người nhận?
+A. Chỉ kết quả
+B. Các tham số và kết quả
+C. Chỉ thông điệp lỗi
+D. Không có thông tin
+B.
+
+Kỹ thuật nào hỗ trợ giao tiếp giữa các ứng dụng phân tán bằng giao thức HTTP?
+A. RMI
+B. REST
+C. RPC
+D. SOAP
+B.
+
+Ưu điểm của SOAP so với REST là gì?
+A. Nhẹ hơn
+B. Có hỗ trợ bảo mật mạnh hơn (WS-Security)
+C. Dễ triển khai hơn
+D. Không cần giao thức
+B.
+
+Trong RMI, đối tượng nào được truyền qua mạng?
+A. Đối tượng cục bộ
+B. Đối tượng stub
+C. Đối tượng tĩnh
+D. Đối tượng không thể truyền
+B.
+
+Hệ phân tán nào sau đây thường sử dụng mô hình P2P?
+A. Hệ thống web
+B. Mạng chia sẻ file như BitTorrent
+C. Hệ thống email
+D. Hệ thống ngân hàng
+B.
+
+Trong hệ phân tán, sao chép dữ liệu (replication) có mục đích gì?
+A. Tăng độ trễ
+B. Cải thiện độ tin cậy và khả năng truy cập
+C. Giảm dung lượng lưu trữ
+D. Ngắt kết nối mạng
+B.
+
+Kỹ thuật nào sau đây không thuộc về lập trình phân tán?
+A. RPC
+B. RMI
+C. MPI
+D. HTML
+D.
+
+Trong hệ phân tán, tính bảo mật có thể được tăng cường bằng cách nào?
+A. Ngắt kết nối mạng
+B. Sử dụng mã hóa dữ liệu
+C. Tăng độ trễ
+D. Giảm số máy
+B.
+
+Hệ phân tán có thể sử dụng mô hình nào để quản lý tiến trình?
+A. Mô hình tập trung
+B. Mô hình phân tán
+C. Mô hình độc lập
+D. Mô hình tĩnh
+B.
+
+Trong hệ thống phân tán, middleware hỗ trợ gì?
+A. Chỉ quản lý phần cứng
+B. Giao tiếp giữa các ứng dụng khác nhau
+C. Tăng độ trễ
+D. Giảm bảo mật
+B.
+
+Hệ phân tán có thể chịu lỗi khi nào?
+A. Khi tất cả máy đều hỏng
+B. Khi ít nhất một máy vẫn hoạt động
+C. Khi không có mạng
+D. Khi không có dữ liệu
+B.
+
+Thuật toán nào sau đây phù hợp để đồng bộ hóa thời gian trong hệ phân tán có độ trễ cao?
+A. Cristian
+B. Berkeley
+C. Lamport
+D. Ring
+C.
+
+Trong hệ phân tán, nếu thời gian đồng bộ hóa là $1/10^{\wedge}7$ mỗi giờ, chênh lệch sau 24 giờ là bao nhiêu [ms]?
+A. 8.64 [ms]
+B. 86.4 [ms]
+C. 864 [ms]
+D. 0.864 [ms]
+A.
+
+Hệ phân tán nào sau đây không cần đồng bộ hóa thời gian?
+A. Hệ thống giao dịch ngân hàng
+B. Hệ thống chia sẻ file P2P
+C. Hệ thống trò chơi thời gian thực
+D. Hệ thống giám sát mạng
+B.
+
+Kỹ thuật nào sau đây sử dụng giao thức SOAP để giao tiếp?
+A. REST
+B. RMI
+C. Web Services
+D. RPC
+C.
+
+Trong hệ phân tán, tính co giãn (scalability) có thể đạt được bằng cách nào?
+A. Tăng số lượng máy chủ
+B. Giảm mạng kết nối
+C. Tăng độ trễ
+D. Ngắt tài nguyên
+A.
+
+Hệ phân tán có thể sử dụng mô hình nào để tổ chức dữ liệu không quan hệ?
+A. Bảng
+B. Đồ thị
+C. Tập tin văn bản
+D. Cây
+B.
+
+Trong RPC, nếu máy B không phản hồi, điều gì xảy ra với máy A?
+A. Tiếp tục hoạt động bình thường
+B. Bị tạm ngưng cho đến khi có phản hồi
+C. Ngắt kết nối mạng
+D. Tự động khởi động lại
+B.
+
+Hệ phân tán nào sau đây yêu cầu đồng bộ hóa thời gian chính xác nhất?
+A. Hệ thống email
+B. Hệ thống giao dịch tài chính
+C. Hệ thống chia sẻ file
+D. Hệ thống quản lý tài nguyên
+B.

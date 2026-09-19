@@ -92,7 +92,86 @@ fileInput.addEventListener('change', async (e) => {
     for (let file of files) {
         const text = await file.text();
         const defaultName = file.name.replace(/\.[^/.]+$/, "");
-        parseTextToSections(text, defaultName, parsedSections);
+        
+        // Cố gắng parse nội dung file như là JSON trước
+        // (vì một số file .md thực chất chứa cấu trúc JSON)
+        try {
+            const jsonData = JSON.parse(text);
+            const sectionName = jsonData.title || defaultName;
+            
+            // Định dạng 1: JSON có chứa mảng questions
+            if (jsonData.questions && Array.isArray(jsonData.questions)) {
+                let sectionObj = { name: sectionName, questions: [] };
+                
+                jsonData.questions.forEach(q => {
+                    let optionsArr = [];
+                    let correctLetters = [];
+                    if (q.options) {
+                        for (let key in q.options) {
+                            optionsArr.push(q.options[key]);
+                        }
+                    }
+                    
+                    let ans = q.answer || q.correct_answer;
+                    if (ans) {
+                        correctLetters = (ans.match(/[A-Z]/g) || []);
+                    }
+                    
+                    sectionObj.questions.push({
+                        question: q.question,
+                        options: optionsArr,
+                        correctLetters: correctLetters,
+                        isMultipleChoice: correctLetters.length > 1,
+                        answerStr: ans
+                    });
+                });
+                
+                if (sectionObj.questions.length > 0) {
+                    parsedSections.push(sectionObj);
+                }
+            }
+            
+            // Định dạng 2: JSON có chứa mảng sections (các chương, phần)
+            if (jsonData.sections && Array.isArray(jsonData.sections)) {
+                jsonData.sections.forEach(sec => {
+                    let secName = sec.section_name || sectionName;
+                    let sectionObj = { name: secName, questions: [] };
+                    
+                    if (sec.questions && Array.isArray(sec.questions)) {
+                        sec.questions.forEach(q => {
+                            let optionsArr = [];
+                            let correctLetters = [];
+                            if (q.options) {
+                                for (let key in q.options) {
+                                    optionsArr.push(q.options[key]);
+                                }
+                            }
+                            
+                            let ans = q.answer || q.correct_answer;
+                            if (ans) {
+                                correctLetters = (ans.match(/[A-Z]/g) || []);
+                            }
+                            
+                            sectionObj.questions.push({
+                                question: q.question,
+                                options: optionsArr,
+                                correctLetters: correctLetters,
+                                isMultipleChoice: correctLetters.length > 1,
+                                answerStr: ans
+                            });
+                        });
+                    }
+                    
+                    if (sectionObj.questions.length > 0) {
+                        parsedSections.push(sectionObj);
+                    }
+                });
+            }
+        } catch (err) {
+            // Nếu parse JSON bị lỗi (nghĩa là file định dạng văn bản bình thường)
+            // thì sử dụng hàm parseTextToSections
+            parseTextToSections(text, defaultName, parsedSections);
+        }
     }
     
     if (parsedSections.length === 0) {

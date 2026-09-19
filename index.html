@@ -16,7 +16,8 @@
             <div class="glass-panel">
                 <h1>Tạo Bài Trắc Nghiệm</h1>
                 <p>Dán toàn bộ danh sách câu hỏi của bạn vào bên dưới. Bạn có thể chia phần bằng cách thêm dòng bắt đầu
-                    bằng dấu # (ví dụ: <b># Chương 1</b>). <br>Hoặc bạn có thể <b>Tải lên nhiều file .txt cùng lúc</b>,
+                    bằng dấu # (ví dụ: <b># Chương 1</b>). <br>Hoặc bạn có thể <b>Tải lên nhiều file .txt hoặc .json
+                        cùng lúc</b>,
                     hệ thống sẽ tự chia mỗi file thành một phần riêng biệt.</p>
                 <textarea id="data-input" placeholder="Ví dụ:
 # Chương 1
@@ -29,8 +30,8 @@ C."></textarea>
                 <div class="setup-actions">
                     <button id="start-btn" class="primary-btn">Bắt Đầu Làm Bài</button>
                     <div class="file-upload">
-                        <label for="file-input" class="secondary-btn">Tải lên File(s) .txt</label>
-                        <input type="file" id="file-input" accept=".txt" multiple style="display: none;">
+                        <label for="file-input" class="secondary-btn">Tải lên File(s) .txt / .json</label>
+                        <input type="file" id="file-input" accept=".txt,.json" multiple style="display: none;">
                     </div>
                 </div>
             </div>
