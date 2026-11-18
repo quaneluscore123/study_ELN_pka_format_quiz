@@ -7,8 +7,20 @@
         {
             "type": "chrome",
             "request": "launch",
+            "name": "Ôn Big Data (thptdll/quiz/index.html)",
+            "file": "${workspaceFolder}/thptdll/quiz/index.html"
+        },
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Ôn tập TMĐT (tmdt/index.html)",
+            "file": "${workspaceFolder}/tmdt/index.html"
+        },
+        {
+            "type": "chrome",
+            "request": "launch",
             "name": "Open index.html",
-            "file": "d:\\quizziz tu tuong hcm\\index.html"
+            "file": "${workspaceFolder}/index.html"
         }
     ]
 }
