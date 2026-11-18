@@ -1,8 +1,11 @@
 {
-"sections": \[
+"title": "CSE703102 - Ôn tập và thi thử Thương mại điện tử",
+"course": "Học phần CSE703102 - Thương mại điện tử",
+"department": "Khoa Hệ thống thông tin - Trường Công nghệ thông tin - Đại học Phenikaa",
+"sections": [
 {
 "section_name": "BUỔI 3 - Hạ tầng công nghệ TMĐT",
-"questions": \[
+"questions": [
 {
 "id": "3.1",
 "question": "Vì sao trang chỉ truy cập được qua bộ lọc bằng JavaScript thường không được lập chỉ mục?",
@@ -303,11 +306,11 @@
 "correct_answer": "B",
 "explanation": "TCP có cơ chế xác nhận và truyền lại; UDP không bảo đảm."
 }
-\]
+]
 },
 {
 "section_name": "BUỔI 4 - Hệ thống thanh toán điện tử",
-"questions": \[
+"questions": [
 {
 "id": "4.1",
 "question": "Phát biểu nào về việc lưu mã bảo mật in trên thẻ là đúng?",
@@ -608,11 +611,11 @@
 "correct_answer": "B",
 "explanation": "Mô hình học từ dữ liệu lịch sử nên có thể tái tạo thiên lệch trong dữ liệu."
 }
-\]
+]
 },
 {
 "section_name": "BUỔI 5 - Marketing điện tử: nền tảng và chiến lược",
-"questions": \[
+"questions": [
 {
 "id": "5.1",
 "question": "Nguyên nhân bỏ giỏ hàng đứng đầu trong nhiều nghiên cứu là:",
@@ -891,7 +894,7 @@
 },
 {
 "id": "5.24",
-"question": "Truy vấn "áo sơ mi loại nào tốt" thuộc loại ý định nào?",
+"question": "Truy vấn \"áo sơ mi loại nào tốt\" thuộc loại ý định nào?",
 "options": {
 "A": "Thông tin",
 "B": "Điều hướng",
@@ -913,11 +916,11 @@
 "correct_answer": "B",
 "explanation": "Vì không do doanh nghiệp phát ra nên đáng tin hơn, nhưng cũng không điều khiển được."
 }
-\]
+]
 },
 {
 "section_name": "BUỔI 6 - Quảng cáo số và đo lường hiệu quả",
-"questions": \[
+"questions": [
 {
 "id": "6.1",
 "question": "Tham số theo dõi chiến dịch gắn vào địa chỉ liên kết dùng để:",
@@ -1218,11 +1221,11 @@
 "correct_answer": "B",
 "explanation": "CPA bằng CPC chia tỷ lệ chuyển đổi nên tỷ lệ nghịch với tỷ lệ chuyển đổi."
 }
-\]
+]
 },
 {
 "section_name": "BUỔI 7 - An toàn và bảo mật trong TMĐT",
-"questions": \[
+"questions": [
 {
 "id": "7.1",
 "question": "Chữ ký số được tạo bằng cách:",
@@ -1523,11 +1526,11 @@
 "correct_answer": "A",
 "explanation": "Một hệ thống có thể bảo đảm bí mật rất tốt mà vẫn vi phạm riêng tư."
 }
-\]
+]
 },
 {
 "section_name": "BUỔI 8 - Pháp luật và đạo đức trong TMĐT",
-"questions": \[
+"questions": [
 {
 "id": "8.1",
 "question": "Nguyên tắc không phân biệt đối xử về hình thức trong Luật Giao dịch điện tử nghĩa là:",
@@ -1828,7 +1831,7 @@
 "correct_answer": "B",
 "explanation": "Sự đồng ý phải cụ thể cho từng mục đích và phải là hành vi chủ động."
 }
-\]
+]
 }
-\]
+]
 }
